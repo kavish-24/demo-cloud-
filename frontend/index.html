@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7f9" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <p class="eyebrow">YOUR DAY, IN FOCUS</p>
+        <h1>Todo list</h1>
+        <p class="subtitle">A little progress adds up.</p>
+      </header>
+
+      <form id="todo-form" class="todo-form">
+        <label class="sr-only" for="todo-title">What needs to get done?</label>
+        <input
+          id="todo-title"
+          name="title"
+          type="text"
+          placeholder="What needs to get done?"
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="add-button">Add todo</button>
+      </form>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+      <section class="list-card" aria-label="Your todos">
+        <div class="list-heading">
+          <h2>Tasks</h2>
+          <span id="todo-count" class="count">0 items</span>
+        </div>
+        <ul id="todo-list" class="todo-list"></ul>
+        <p id="empty-state" class="empty-state">Nothing here yet. Add your first todo above.</p>
+      </section>
+      <footer>Keep it simple. One thing at a time.</footer>
+    </main>
+    <script src="/config.js"></script>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
